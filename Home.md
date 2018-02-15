@@ -1,6 +1,6 @@
 # Modellazione Vasca woodline v 
 ### 1. Ho iniziato con l'importare il 3D di riferimento
-https://github.com/emanuelvaetisi/labmod17_ex3/blob/master/img/tutorial/VASCA/1_PROCEDIMENTO%20DI%20IMPORTO.PNG
+
 ### 2. Modellazione del rubinetto partendo da un cilindro
 https://github.com/emanuelvaetisi/labmod17_ex3/blob/master/img/tutorial/VASCA/3_cilindro%20per%20rubinetteria.PNG
 ### 3. Piega finale del tubo attraverso i comandi move e cut
